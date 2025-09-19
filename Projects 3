@@ -1,0 +1,18 @@
+#include <iostream>
+#include <vector>
+#include <cstdlib>
+#include <ctime>
+using namespace std;
+
+int main() {
+    srand(time(0));
+    vector<string> heroes = {"a brave knight", "a lost traveler", "a young wizard"};
+    vector<string> quests = {"seeks a hidden treasure", "fights a mighty dragon", "explores a dark forest"};
+    vector<string> endings = {"and finds eternal glory.", "but never returns.", "and learns the truth."};
+
+    cout << "Story: " << heroes[rand()%heroes.size()] << " "
+         << quests[rand()%quests.size()] << " "
+         << endings[rand()%endings.size()] << endl;
+
+    return 0;
+}
